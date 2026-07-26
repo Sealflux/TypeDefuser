@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://8ireuho7av30"]
+
+[ext_resource type="Script" uid="uid://i6eui6ei7p8b" path="res://main.gd" id="1_ig7tw"]
+
+[node name="Game" type="Node2D" unique_id=489454628]
+script = ExtResource("1_ig7tw")
+
+[node name="BombIcon" type="Label" parent="." unique_id=1802371948]
+offset_left = 580.0
+offset_top = 100.0
+offset_right = 668.0
+offset_bottom = 214.54546
+theme_override_font_sizes/font_size = 80
+text = "💣"
+
+[node name="TimerLabel" type="Label" parent="." unique_id=448010191]
+offset_left = 580.0
+offset_top = 200.0
+offset_right = 653.0
+offset_bottom = 288.0
+theme_override_font_sizes/font_size = 64
+text = "10"
+
+[node name="WordLabel" type="Label" parent="." unique_id=1902274626]
+offset_left = 580.0
+offset_top = 300.0
+offset_right = 620.0
+offset_bottom = 323.0
+theme_override_font_sizes/font_size = 48
+text = "Bomb"
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=775745162]
+offset_left = 580.0
+offset_top = 370.0
+offset_right = 715.0
+offset_bottom = 415.0
+theme_override_font_sizes/font_size = 32
+text = "Words: 0"
+
+[node name="TitleLabel" type="Label" parent="." unique_id=656669079]
+offset_left = 580.0
+offset_top = 30.0
+offset_right = 620.0
+offset_bottom = 97.0
+theme_override_font_sizes/font_size = 48
+text = "TYPEDEFUSER"
+
+[node name="InstructionLabel" type="Label" parent="." unique_id=755512922]
+offset_left = 580.0
+offset_top = 440.0
+offset_right = 979.0
+offset_bottom = 474.0
+theme_override_font_sizes/font_size = 24
+text = "Type the word to defuse the bomb"
+
+[node name="TextInput" type="TextEdit" parent="." unique_id=2058022465]
+offset_left = 480.0
+offset_top = 500.0
+offset_right = 680.0
+offset_bottom = 540.0
+placeholder_text = "Type here..."
+
+[node name="GameTimer" type="Timer" parent="." unique_id=894533895]
+autostart = true
+
+[connection signal="text_changed" from="TextInput" to="." method="_on_text_input_text_changed"]
